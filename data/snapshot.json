@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09T17:55:11Z",
+  "generated_at": "2026-12-10T19:40:47Z",
   "languages": {
-    "fetched_at": "2026-12-09T17:55:12Z",
+    "fetched_at": "2026-12-10T19:40:48Z",
     "items": [
       {
         "name": "Markdown",
-        "pct": 26.15
+        "pct": 26.14
       },
       {
         "name": "Python",
@@ -13,7 +13,7 @@
       },
       {
         "name": "Powershell",
-        "pct": 8.11
+        "pct": 8.13
       },
       {
         "name": "Javascript",
@@ -26,14 +26,10 @@
     ]
   },
   "coding": {
-    "fetched_at": "2026-12-09T17:55:12Z",
-    "total_seconds": 49412,
-    "projects": 11,
+    "fetched_at": "2026-12-10T19:40:48Z",
+    "total_seconds": 49220,
+    "projects": 10,
     "days": [
-      {
-        "date": "2026-11-26",
-        "seconds": 1838
-      },
       {
         "date": "2026-11-27",
         "seconds": 0
@@ -84,12 +80,16 @@
       },
       {
         "date": "2026-12-09",
-        "seconds": 0
+        "seconds": 281
+      },
+      {
+        "date": "2026-12-10",
+        "seconds": 1365
       }
     ]
   },
   "activity": {
-    "fetched_at": "2026-12-09T17:55:12Z",
+    "fetched_at": "2026-12-10T19:40:48Z",
     "items": [
       {
         "verb": "closed",
@@ -164,9 +164,9 @@
     ]
   },
   "anilist": {
-    "fetched_at": "2026-12-09T17:55:12Z",
-    "series_tracked": 351,
-    "chapters_read": 20161,
+    "fetched_at": "2026-12-10T19:40:48Z",
+    "series_tracked": 352,
+    "chapters_read": 20184,
     "volumes_read": 23,
     "mean_score": 8.667,
     "reading": [
@@ -191,7 +191,7 @@
     ]
   },
   "steam": {
-    "fetched_at": "2026-12-09T17:55:12Z",
+    "fetched_at": "2026-12-10T19:40:48Z",
     "owned_games": 519,
     "recent": [
       {
@@ -201,8 +201,14 @@
         "icon_mime": "image/jpeg"
       },
       {
-        "name": "Chained Beasts",
-        "two_week_minutes": 21
+        "name": "Tabletop Simulator",
+        "two_week_minutes": 43,
+        "icon": "/9j/4AAQSkZJRgABAQEASABIAAD/2wBDAAMCAgMCAgMDAwMEAwMEBQgFBQQEBQoHBwYIDAoMDAsKCwsNDhIQDQ4RDgsLEBYQERMUFRUVDA8XGBYUGBIUFRT/2wBDAQMEBAUEBQkFBQkUDQsNFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBT/wAARCAAgACADAREAAhEBAxEB/8QAGQAAAwADAAAAAAAAAAAAAAAABwgJAgUG/8QALxAAAQMDAwMDAwIHAAAAAAAAAQIDBAUGEQcSIQAIEwkiQRUxgRRCFhcyUmGRkv/EABoBAQACAwEAAAAAAAAAAAAAAAABBwQFCAb/xAAvEQABAgUDAwIDCQAAAAAAAAABAhEAAwQhMQUSQQYTUWFxIsHRBxQVIzKBkbHh/9oADAMBAAIRAxEAPwBZewzt/sPuRum+/wCY06tK+kxWJkdqmPYdlLcdLZRjapSlKUptKQMcq/z0hFB9FfTr7ebrsilV5uz3n5TqC3Mi1CpyXVRZSCUPMrG5PKHEqT/SM4zjnpCDTR+xvRighIhae282R+5cBDivyVAk9IRCHXy3Faadw+oFCgZhN0e5J0eKGfYG20SFhvbj7DaE46QhnfSDqDR7nqzRHnFsoq9uTGUOMq2uNuJW2oKQr9qgnfgjkdIRXPVTUu0u23Tmfc1bebQlpoJSlx5tEuqyENHajesjyvKS38kk7fx0icxloLr5a3cPY7Nx2zJBwEImwHFAvQnVJCvG5jjOCORx+QQECGiHvqR29/DXe3qWwEbW5EuNNSf7vNFZcUf+lK/10iIPfpoaS0+jREawx5Exy44L8yG3HafQGm2fGEqWW9hUrhZ+R9ut3SUkqbL3rf5R5PUtTqaacZcoBgP39+bD2h0NVLnF/WzLj3RCoNa+noXPgR7hcjx0+VKVDyIBCx5EpUrAAIPznpqcqmoqfuAfEcX+Z+kZnSpr9e1EUyie2G3FKNxAJYOBgnAu3Jdmhe7T7sp2m+ncW3bPpFKtusBbRn12nwmiqeUICPI62pACnCkJClfJBUNu7ArlerzNrJSx8x1fS/ZpQpnGZOmlSGsk5f1II98ctdnhcu7ql0/XGArUuVWZ7+oyEtR6hFTBabgyGGwoIWkpVuQsISM8KB4A28nrPpdSTMSEr/VHi+oehZ1DNXNoyO0EkgEkm2Rj+L8R1fZFr9aenmmVWsmuzfolxImSH9ssbA8CBtQCcDOQoEA5OfserA06fLCAhRv4Prz/AJHNOuUk5UxU5CSxGRfHBGQM3g/1fVnS+r1Ogi8qxTE06nVBU55SJyWX3R4ylLe/ekhIXsXxg+0gHnqdYpabUEp3TGKcB7fWM/ozX9U6XXP+7SH7w2lW1yLjzYjNj5fhoWyo31pTW9WFw2Koi3bWkVJtlLrdSbkCPGKgkubiMHj3Yz7eRzjqrV0K+/t2EJf3tHYdL1bSfhPfNUlU8IJII2upnZs+mL+ka/VrXyg6UXNWba0hribwgVanmnOSf024OeVBCgVEcqSo5GzAOAD852dNRLp5xKT8P9xXmudVUut6UmXPl/nuTYlk+Dw7jgvzi0f/2Q==",
+        "icon_mime": "image/jpeg"
+      },
+      {
+        "name": "Data Center Tycoon Demo",
+        "two_week_minutes": 28
       }
     ]
   },
