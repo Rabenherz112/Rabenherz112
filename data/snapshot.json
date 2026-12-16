@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-16T00:21:43Z",
+  "generated_at": "2026-12-16T15:23:34Z",
   "languages": {
-    "fetched_at": "2026-12-16T00:21:47Z",
+    "fetched_at": "2026-12-16T15:23:35Z",
     "items": [
       {
         "name": "Markdown",
-        "pct": 26.3
+        "pct": 26.21
       },
       {
         "name": "Python",
-        "pct": 20.51
+        "pct": 20.54
       },
       {
         "name": "Javascript",
-        "pct": 8.9
+        "pct": 8.91
       },
       {
         "name": "Powershell",
-        "pct": 7.9
+        "pct": 7.91
       },
       {
         "name": "YAML",
-        "pct": 6.07
+        "pct": 6.08
       }
     ]
   },
   "coding": {
-    "fetched_at": "2026-12-16T00:21:47Z",
-    "total_seconds": 104159,
+    "fetched_at": "2026-12-16T15:23:35Z",
+    "total_seconds": 103989,
     "projects": 14,
     "days": [
       {
@@ -80,7 +80,7 @@
       },
       {
         "date": "2026-12-15",
-        "seconds": 170
+        "seconds": 0
       },
       {
         "date": "2026-12-16",
@@ -89,8 +89,29 @@
     ]
   },
   "activity": {
-    "fetched_at": "2026-12-16T00:21:44Z",
+    "fetched_at": "2026-12-16T15:23:35Z",
     "items": [
+      {
+        "verb": "approved",
+        "num": "#3449",
+        "repo": "awesome-selfhosted/awesome-selfhosted-data",
+        "url": "https://github.com/awesome-selfhosted/awesome-selfhosted-data/pull/3449#pullrequestreview-6370793964",
+        "when": "2026-12-16T12:08:22Z"
+      },
+      {
+        "verb": "closed",
+        "num": "#3443",
+        "repo": "awesome-selfhosted/awesome-selfhosted-data",
+        "url": "https://github.com/awesome-selfhosted/awesome-selfhosted-data/issues/3443",
+        "when": "2026-12-16T12:02:38Z"
+      },
+      {
+        "verb": "closed",
+        "num": "#3457",
+        "repo": "awesome-selfhosted/awesome-selfhosted-data",
+        "url": "https://github.com/awesome-selfhosted/awesome-selfhosted-data/issues/3457",
+        "when": "2026-12-16T11:48:32Z"
+      },
       {
         "verb": "opened",
         "num": "#3445",
@@ -104,13 +125,6 @@
         "repo": "awesome-selfhosted/awesome-selfhosted-data",
         "url": "",
         "when": "2026-12-13T20:16:55Z"
-      },
-      {
-        "verb": "opened",
-        "num": "#3443",
-        "repo": "awesome-selfhosted/awesome-selfhosted-data",
-        "url": "https://github.com/awesome-selfhosted/awesome-selfhosted-data/issues/3443",
-        "when": "2026-12-13T20:05:24Z"
       },
       {
         "verb": "closed",
@@ -139,34 +153,13 @@
         "repo": "awesome-selfhosted/awesome-selfhosted-data",
         "url": "",
         "when": "2026-12-07T21:47:44Z"
-      },
-      {
-        "verb": "closed",
-        "num": "#3402",
-        "repo": "awesome-selfhosted/awesome-selfhosted-data",
-        "url": "",
-        "when": "2026-12-06T11:49:34Z"
-      },
-      {
-        "verb": "opened",
-        "num": "#3404",
-        "repo": "awesome-selfhosted/awesome-selfhosted-data",
-        "url": "",
-        "when": "2026-12-06T11:49:17Z"
-      },
-      {
-        "verb": "closed",
-        "num": "#3403",
-        "repo": "awesome-selfhosted/awesome-selfhosted-data",
-        "url": "",
-        "when": "2026-12-06T09:55:11Z"
       }
     ]
   },
   "anilist": {
-    "fetched_at": "2026-12-16T00:21:44Z",
+    "fetched_at": "2026-12-16T15:23:34Z",
     "series_tracked": 355,
-    "chapters_read": 20365,
+    "chapters_read": 20371,
     "volumes_read": 23,
     "mean_score": 8.667,
     "reading": [
@@ -191,7 +184,7 @@
     ]
   },
   "steam": {
-    "fetched_at": "2026-12-16T00:21:44Z",
+    "fetched_at": "2026-12-16T15:23:34Z",
     "owned_games": 519,
     "recent": [
       {
