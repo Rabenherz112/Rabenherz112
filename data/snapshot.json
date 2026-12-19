@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-18T10:32:32Z",
+  "generated_at": "2026-12-19T10:01:32Z",
   "languages": {
-    "fetched_at": "2026-12-18T10:32:33Z",
+    "fetched_at": "2026-12-19T10:01:32Z",
     "items": [
       {
         "name": "Markdown",
-        "pct": 26.23
+        "pct": 26.25
       },
       {
         "name": "Python",
-        "pct": 20.52
+        "pct": 20.53
       },
       {
         "name": "Javascript",
-        "pct": 8.9
+        "pct": 8.91
       },
       {
         "name": "Powershell",
-        "pct": 7.92
+        "pct": 7.87
       },
       {
         "name": "YAML",
@@ -26,14 +26,10 @@
     ]
   },
   "coding": {
-    "fetched_at": "2026-12-18T10:32:33Z",
-    "total_seconds": 99506,
-    "projects": 13,
+    "fetched_at": "2026-12-19T10:01:32Z",
+    "total_seconds": 97898,
+    "projects": 12,
     "days": [
-      {
-        "date": "2026-12-05",
-        "seconds": 1529
-      },
       {
         "date": "2026-12-06",
         "seconds": 13701
@@ -84,12 +80,16 @@
       },
       {
         "date": "2026-12-18",
-        "seconds": 1184
+        "seconds": 1105
+      },
+      {
+        "date": "2026-12-19",
+        "seconds": 0
       }
     ]
   },
   "activity": {
-    "fetched_at": "2026-12-18T10:32:33Z",
+    "fetched_at": "2026-12-19T10:01:32Z",
     "items": [
       {
         "verb": "approved",
@@ -164,9 +164,9 @@
     ]
   },
   "anilist": {
-    "fetched_at": "2026-12-18T10:32:33Z",
-    "series_tracked": 357,
-    "chapters_read": 20414,
+    "fetched_at": "2026-12-19T10:01:32Z",
+    "series_tracked": 358,
+    "chapters_read": 20478,
     "volumes_read": 23,
     "mean_score": 8.667,
     "reading": [
@@ -191,8 +191,8 @@
     ]
   },
   "steam": {
-    "fetched_at": "2026-12-18T10:32:33Z",
-    "owned_games": 519,
+    "fetched_at": "2026-12-19T10:01:32Z",
+    "owned_games": 521,
     "recent": [
       {
         "name": "PUKEY GODDESS SHOT TRICK",
