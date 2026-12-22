@@ -1,39 +1,35 @@
 {
-  "generated_at": "2026-12-21T11:48:28Z",
+  "generated_at": "2026-12-22T11:36:05Z",
   "languages": {
-    "fetched_at": "2026-12-21T11:48:29Z",
+    "fetched_at": "2026-12-22T11:36:06Z",
     "items": [
       {
         "name": "Markdown",
-        "pct": 26.72
+        "pct": 26.68
       },
       {
         "name": "Python",
-        "pct": 20.55
+        "pct": 20.56
       },
       {
         "name": "Javascript",
-        "pct": 8.91
+        "pct": 8.78
       },
       {
         "name": "Powershell",
-        "pct": 7.63
+        "pct": 7.64
       },
       {
         "name": "YAML",
-        "pct": 5.76
+        "pct": 5.75
       }
     ]
   },
   "coding": {
-    "fetched_at": "2026-12-21T11:48:29Z",
-    "total_seconds": 132004,
+    "fetched_at": "2026-12-22T11:36:06Z",
+    "total_seconds": 115803,
     "projects": 19,
     "days": [
-      {
-        "date": "2026-12-08",
-        "seconds": 20625
-      },
       {
         "date": "2026-12-09",
         "seconds": 10525
@@ -80,16 +76,20 @@
       },
       {
         "date": "2026-12-20",
-        "seconds": 8957
+        "seconds": 10673
       },
       {
         "date": "2026-12-21",
         "seconds": 1852
+      },
+      {
+        "date": "2026-12-22",
+        "seconds": 2708
       }
     ]
   },
   "activity": {
-    "fetched_at": "2026-12-21T11:48:29Z",
+    "fetched_at": "2026-12-22T11:36:06Z",
     "items": [
       {
         "verb": "closed",
@@ -164,9 +164,9 @@
     ]
   },
   "anilist": {
-    "fetched_at": "2026-12-21T11:48:29Z",
-    "series_tracked": 358,
-    "chapters_read": 20528,
+    "fetched_at": "2026-12-22T11:36:05Z",
+    "series_tracked": 359,
+    "chapters_read": 20543,
     "volumes_read": 23,
     "mean_score": 8.667,
     "reading": [
@@ -191,12 +191,12 @@
     ]
   },
   "steam": {
-    "fetched_at": "2026-12-21T11:48:29Z",
+    "fetched_at": "2026-12-22T11:36:06Z",
     "owned_games": 525,
     "recent": [
       {
         "name": "Meltdown Crew",
-        "two_week_minutes": 147
+        "two_week_minutes": 343
       },
       {
         "name": "Split Brain Samsara",
