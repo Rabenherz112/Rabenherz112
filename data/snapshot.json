@@ -1,39 +1,35 @@
 {
-  "generated_at": "2026-12-29T12:31:54Z",
+  "generated_at": "2026-12-30T11:52:21Z",
   "languages": {
-    "fetched_at": "2026-12-29T12:31:55Z",
+    "fetched_at": "2026-12-30T11:52:22Z",
     "items": [
       {
         "name": "Markdown",
-        "pct": 26.37
+        "pct": 26.42
       },
       {
         "name": "Python",
-        "pct": 21.03
+        "pct": 20.66
       },
       {
         "name": "Javascript",
-        "pct": 8.47
+        "pct": 8.5
       },
       {
         "name": "Powershell",
-        "pct": 7.36
+        "pct": 7.38
       },
       {
         "name": "YAML",
-        "pct": 5.81
+        "pct": 5.82
       }
     ]
   },
   "coding": {
-    "fetched_at": "2026-12-29T12:31:55Z",
-    "total_seconds": 118079,
-    "projects": 19,
+    "fetched_at": "2026-12-30T11:52:22Z",
+    "total_seconds": 104199,
+    "projects": 17,
     "days": [
-      {
-        "date": "2026-12-16",
-        "seconds": 18414
-      },
       {
         "date": "2026-12-17",
         "seconds": 10079
@@ -60,7 +56,7 @@
       },
       {
         "date": "2026-12-23",
-        "seconds": 20083
+        "seconds": 21262
       },
       {
         "date": "2026-12-24",
@@ -84,13 +80,24 @@
       },
       {
         "date": "2026-12-29",
-        "seconds": 1405
+        "seconds": 4472
+      },
+      {
+        "date": "2026-12-30",
+        "seconds": 288
       }
     ]
   },
   "activity": {
-    "fetched_at": "2026-12-29T12:31:54Z",
+    "fetched_at": "2026-12-30T11:52:21Z",
     "items": [
+      {
+        "verb": "closed",
+        "num": "#3511",
+        "repo": "awesome-selfhosted/awesome-selfhosted-data",
+        "url": "",
+        "when": "2026-12-29T01:43:46Z"
+      },
       {
         "verb": "closed",
         "num": "#826",
@@ -153,20 +160,13 @@
         "repo": "awesome-foss/awesome-sysadmin-data",
         "url": "",
         "when": "2026-12-28T14:40:18Z"
-      },
-      {
-        "verb": "opened",
-        "num": "#135",
-        "repo": "awesome-foss/awesome-sysadmin-data",
-        "url": "",
-        "when": "2026-12-28T13:02:21Z"
       }
     ]
   },
   "anilist": {
-    "fetched_at": "2026-12-29T12:31:55Z",
+    "fetched_at": "2026-12-30T11:52:21Z",
     "series_tracked": 362,
-    "chapters_read": 20676,
+    "chapters_read": 20706,
     "volumes_read": 23,
     "mean_score": 8.667,
     "reading": [
@@ -191,12 +191,12 @@
     ]
   },
   "steam": {
-    "fetched_at": "2026-12-29T12:31:55Z",
+    "fetched_at": "2026-12-30T11:52:21Z",
     "owned_games": 535,
     "recent": [
       {
         "name": "Rift of the NecroDancer",
-        "two_week_minutes": 603,
+        "two_week_minutes": 604,
         "icon": "/9j/4AAQSkZJRgABAQIAJQAlAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAgACADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAABAgCBQcD/8QALBAAAQMDAwMCBQUAAAAAAAAAAQIDBAUGEQASIQcTMRRBCDJRcYEVImFykf/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/EABgRAAMBAQAAAAAAAAAAAAAAAAABAhEx/9oADAMBAAIRAxEAPwDC6zVU04ISG+44vOBnAH31bRLU6iS4qZcez6muOobkn0bgKh9QDydWvSKlMVvrta8Oa2lyO2VSChQyCW0LcGR/ZI0wHxAdZat00uGiwabSYkuNKZL7zkgqG4BRSUIIIAIxnJB+Yca3VPS6KyiY8xOVAq8KRTqgjgsSGyhX+EAj86O0zPWCXZN92HbDlV3MzLiUhujTENhTkZ5YyN5HhAUQlQ58/wAZCvxkyWVSIlRbLc6G8uNIQfKXEHBGrNb0Jk4NQqlu3PTLjt8o/UYCspSsZStJBBSfHBBUDz4OtppF7wuu1bhWbeto+kWpDkhmoRJmHI5SnJKQUHg4AwSR44OBrGtCPwyuU3JZlSY0hsYS4w5sI/I0c6MHNjWRZyqTaEdsOLjW5Ocap4cd4MhClpIcOOTvQT7fuA+xUm4n5ky8bll1WKIVRfqLypEUHPZVuxtz78Y59850CzUboiQ/Sw7pqaY3fEoMuOqUnvBfcDnJ+beArP11zn1Gv1i4XqpcEpqbJkISh15KEtqVtGEkhKQCccZ84x9NSU0wj//Z",
         "icon_mime": "image/jpeg"
       },
@@ -205,9 +205,9 @@
         "two_week_minutes": 352
       },
       {
-        "name": "Ready or Not",
-        "two_week_minutes": 125,
-        "icon": "/9j/4AAQSkZJRgABAQIAJQAlAAD/2wBDAAMCAgMCAgMDAwMEAwMEBQgFBQQEBQoHBwYIDAoMDAsKCwsNDhIQDQ4RDgsLEBYQERMUFRUVDA8XGBYUGBIUFRT/2wBDAQMEBAUEBQkFBQkUDQsNFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBT/wAARCAAgACADAREAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAABgcDBQQICf/EAC4QAAEDBAEDBAEBCQAAAAAAAAECAwQFBgcREgAIIRMUIjFBUTJCUmFicoKRkv/EABsBAAEEAwAAAAAAAAAAAAAAAAEAAgMEBQYH/8QAKREAAQMDAgUDBQAAAAAAAAAAAQACEQMEBRIhBjFBUXEUYWOBkaHR0v/aAAwDAQACEQMRAD8A1Ys7ADlxWnTqufbJbksh3k4H/A8/ehr/AF1AXQYUgCR6klClJUCCDog/jqRBMHEGNF5GfqjaA0faJbUfUDn7xV9cB/T+emuMIhRUbHK6lal2VbTeqO6WzsOb8fpoa/66U7pLoM3nS78KdrvbGbTdYSa3KYp81h6Ol312ir9gb8pJ39p0eq+kOc6U6YCF8+3a/h5nKeV7ZtmkrvebfbluuVWTT23xSIjMZBbWhtQKUuPnSy4ofLn52ddFo1Q08kEQdu2XJ1Qg43y3WKZEoNcrNSqlCr6qbGEZquU2PBdlCctpOklbLjXHmB/GPogAObzaEQVa3rj8Y5xb3kU9pvhDmTEVWNofEokMpePH+QUtaf8AHoAyWpd0rcK9511YxtXHFrzrZolRtiG6xBhT5NPktvvILgClsuqWUc9KJBCdeOsXTua9WppdQLQes8vwukZHhrC2lpUr22XZVe0SGhhBd7A6jv8ARQ9098XF2291d7O2vd3soNzxYtQn0qssioRpJUkp0pDu/CSg8daKQeIPEa6nrV6tMAU6Rf4MQsRgsNjcmyo6+yDbYtIgOaXah32I5LP7fsxHKcTM1wX9dVLqNUptmvQKA2pLUJmEh5p8OtRmQQnkr02gSAVEADevHUlCpUqtl9Ms38yqWcxljjKzadjeNuGkSS1umDJ23J8oSuHusv2+cKVehyqNS3aJUqMxSJ1xM0uWVLbYBSHFOeoW+eyrZ1rZ1oa6oeruQ7a3P3H6W5s4T4fc0E5tgn4z/SQ92d0FyXdjTHdkyKbTI8CyHkvwJLKHPWeUPr1drKSP7QOtgDACT3XJpVX3D5+rPcdfyLtr1Op9Mnphtwi1TUuBpSUKWQrS1qO/nr714HRa0NEBAmVS4+yLFsanXFFk2fb90Kq0X2zcitxlOuQDpY9SOUqTxX8wdnflKf06JE9UkcWX3Z3XZXb/AHFiGPApky3qyt1a5UlLhkxw4EcktkLCQNo5eUnypXTSwF2pGei//9k=",
+        "name": "Portal 2",
+        "two_week_minutes": 209,
+        "icon": "/9j/4AAQSkZJRgABAQIAJQAlAAD/2wBDAAMCAgMCAgMDAwMEAwMEBQgFBQQEBQoHBwYIDAoMDAsKCwsNDhIQDQ4RDgsLEBYQERMUFRUVDA8XGBYUGBIUFRT/2wBDAQMEBAUEBQkFBQkUDQsNFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBT/wAARCAAgACADAREAAhEBAxEB/8QAGQAAAwADAAAAAAAAAAAAAAAABgcIAAQJ/8QALBAAAQMEAQIFAgcAAAAAAAAAAQIDBAUGBxEhABIIIjFBURQVEyMyU2Fxkv/EABoBAAIDAQEAAAAAAAAAAAAAAAQFAAEGBwL/xAAoEQABBQABAwMDBQAAAAAAAAABAAIDBBExBSFBUWFiEiJxMkKBsfD/2gAMAwEAAhEDEQA/AJopKI1Bgtwac2IcRoaS21wP7PyT7k8nokduEPytv7s7++5/s9XpUxMO3rBqF81RTVPlIgxo0GI6+84pRHe40CAAPUkhR+OD/G2VOjLeeWRZ2HfUi6l1av0mIST6dJAAQFki0lwZlStuvIbllrQPmKkkFIUlaSeRwQR6EdB2IXwSOhk5CZ07UdyBtiH9LkXeEDIeF4F6zqrmGSG4cRhP0EB+G7JYkPFR2pYQlQISB+lXBKvfXQh3wjhnlWNd9Kxp4jPCjeGQo2Po1gqpLUp6j1BEdphckMoCm1JU2lIWhxX5fadgK3okgHryCQVfISfx6lBxzbjkSTHgVibARHjvOhJ/GWlK1pQoHXeAAo+uwO7RAJB6HSjaylHJE76ZCCB75pwjyuM9TmdJ1SeGwz64GkE/HQBoPj8cFRveGUXKxVZtQnyDOqT6tuEAJAIGgOOAAAAAPTXWFklfK8vkOkrrkEEdaJsMIxo4CN/ADhWws1ZJqUzI9y0+j25byGZKqbOlojfc3FqV2t96lDyDsJXrk7A43sDEooBXX42rKoWZcdTo1LzzbVuWdb1MclxbOpKIyhMdYaUptC1pkjuG0hKEBGk8cEgHqgcXpc8b5buq2cfYwyBRqk6uDTYDTAaCQpMF4knuKdaKXAQCVb9ACdFI60MrJ4a8FyN2gdh8Tp/tY2tNTs3LnTJo8c46fm0gDf44/wAUtsp5RpeRJkGqRrdYoNYU2r7m7EdJZluk8LSjXkPrvkk75JI2V1qyyy4SBgafOcE+ueE76dSkosMLpS9u/bvIHpvn2SjEwn36Xam+LPrD89TVMTXyDnKdVsd23YtNW2xRocGOqc4ydrmP9oVpZ9gjyp7flOyTpISzlvSPrMqt7NHPufU/hIq3SYorst9/d7uw39o9B+eSlR9YdevSxPcX/9k=",
         "icon_mime": "image/jpeg"
       }
     ]
